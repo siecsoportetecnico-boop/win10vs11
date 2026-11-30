@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Vale la pena pasar a Windows 11? Lo que opinan los usuarios | Encuestas de hoy para el futuro</title>
+<meta name="description" content="Analizamos 249 comentarios de redes sociales: ¿vale la pena pasar a Windows 11 si tu PC ya funciona con Windows 10? Resultados, citas y argumentos de cada lado.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#040a1a; --panel:#081433; --panel2:#0b1b45;
+  --azul:#1f6bff; --cyan:#19e6ff; --naranja:#ff8a1f; --oro:#ffd21f;
+  --blanco:#f4f8ff; --gris:#a9b8d6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#0d2a7a55,transparent),var(--fondo);color:var(--blanco);font:400 18px/1.65 Barlow,Arial,sans-serif}
+main,header,footer{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+
+.marca{display:flex;align-items:center;gap:10px;padding-top:22px;font:800 20px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em}
+.marca b{color:var(--cyan);font-weight:800}
+.marca i{width:34px;height:34px;border:2px solid var(--cyan);border-radius:12px 12px 12px 2px;display:grid;place-items:end center;padding-bottom:6px;gap:2px;grid-auto-flow:column;align-content:end;box-shadow:0 0 12px #19e6ff66}
+.marca i s{display:block;width:4px;background:var(--cyan);text-decoration:none}
+
+.portada{padding:34px 0 10px}
+.portada h1{font-size:clamp(46px,11vw,96px);text-transform:uppercase}
+.portada h1 span{display:block}
+.portada h1 .y{color:var(--oro)}
+.portada p.sub{font:600 clamp(20px,4vw,28px)/1.2 "Barlow Condensed",sans-serif;color:var(--blanco);max-width:640px;margin:18px 0 16px;text-transform:uppercase}
+.pastilla{display:inline-block;border:2px solid var(--azul);border-radius:999px;padding:4px 16px;font-weight:600;font-size:16px;color:var(--cyan);box-shadow:0 0 14px #1f6bff66}
+
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:2px solid var(--azul);border-radius:18px;padding:22px 20px;margin:28px 0;box-shadow:0 0 22px #1f6bff40,inset 0 0 30px #1f6bff14}
+.panel h2{font-size:clamp(28px,6vw,38px);margin-bottom:6px}
+.base{color:var(--cyan);font-weight:600;margin:0 0 18px;font-size:16px}
+section>h2{font-size:clamp(30px,6vw,42px);margin:44px 0 10px}
+p{margin:0 0 14px;max-width:70ch}
+
+.etq{display:inline-block;font:800 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.hecho{background:var(--cyan);color:#021326}
+.opinion{background:var(--naranja);color:#1c0b00}
+.interp{background:var(--oro);color:#1c1500}
+
+/* barras */
+.fila{display:grid;grid-template-columns:1fr auto;gap:2px 14px;margin:0 0 16px}
+.fila .nom{font-weight:600;line-height:1.25}
+.fila .num{font:800 22px/1 "Barlow Condensed",sans-serif;text-align:right;white-space:nowrap}
+.fila .num small{font-weight:600;color:var(--gris);font-size:18px;margin-left:8px}
+.pista{grid-column:1/-1;height:16px;background:#0a1f55;border-radius:8px;overflow:hidden}
+.pista span{display:block;height:100%;border-radius:8px}
+
+figure{margin:30px 0}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:2px solid var(--azul);box-shadow:0 0 26px #1f6bff55}
+figcaption{color:var(--gris);font-size:15px;margin-top:8px}
+figure.sin-imagen img{display:none}
+figure.sin-imagen::before{content:"Aquí va la infografía 1:1 (guarda la imagen como infografia-win11.jpg junto a este archivo)";display:grid;place-items:center;text-align:center;aspect-ratio:1/1;max-height:420px;width:100%;border:2px dashed var(--azul);border-radius:16px;color:var(--gris);padding:20px}
+
+/* dos lados */
+.lados{display:grid;gap:18px}
+@media(min-width:760px){.lados{grid-template-columns:1fr 1fr}}
+.lado{border-radius:16px;padding:20px;background:var(--panel);border:2px solid var(--azul)}
+.lado.no{border-color:var(--naranja);box-shadow:0 0 18px #ff8a1f33}
+.lado.si{border-color:var(--cyan);box-shadow:0 0 18px #19e6ff33}
+.lado h3{font-size:30px;margin-bottom:4px}
+.lado .cnt{color:var(--gris);font-weight:600;margin-bottom:14px;font-size:16px}
+blockquote{margin:0 0 14px;padding:2px 0 2px 14px;border-left:4px solid currentColor}
+.no blockquote{color:var(--naranja)} .si blockquote{color:var(--cyan)}
+blockquote p{color:var(--blanco);margin:0;font-size:18px}
+
+.otros blockquote{color:var(--oro)}
+.temas{display:grid;gap:12px;padding:0;margin:0;list-style:none}
+@media(min-width:760px){.temas{grid-template-columns:1fr 1fr}}
+.temas li{background:var(--panel);border:2px solid var(--azul);border-radius:14px;padding:14px 16px}
+.temas strong{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;color:var(--oro);margin-bottom:4px}
+.temas span{font-size:16px;color:var(--gris)}
+
+.cierre{background:var(--oro);color:#1a1300;border-radius:16px;padding:22px 20px;margin:40px 0 18px;text-align:center}
+.cierre p{margin:0 auto;max-width:none;font:800 clamp(28px,7vw,46px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.nota{color:var(--gris);font-size:14px;max-width:none;padding-bottom:30px;border-top:1px solid #1f6bff55;padding-top:14px;margin-top:30px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="marca"><i aria-hidden="true"><s style="height:8px"></s><s style="height:14px"></s><s style="height:20px"></s></i><span>ENCUESTAS DE HOY <b>PARA EL FUTURO</b></span></div>
+  <div class="portada">
+    <h1><span>¿Vale la pena</span><span>pasar a</span><span class="y">Windows 11?</span></h1>
+    <p class="sub">Lo que opinan los usuarios cuando su PC ya funciona con Windows 10</p>
+    <span class="pastilla">Comentarios de redes sociales</span>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <h2>La respuesta corta</h2>
+  <p>Analizamos <strong>249 comentarios</strong> de una publicación de Facebook que preguntaba: «¿Realmente vale la pena actualizar a Windows 11 si tu PC funciona perfectamente con Windows 10?». Los escribieron 206 personas distintas.</p>
+  <p>El resultado: <strong>47% de los comentarios analizados</strong> dice que no vale la pena y prefiere quedarse en Windows 10. El <strong>18%</strong> defiende Windows 11 y el <strong>13%</strong> responde que depende del equipo y del uso.</p>
+  <p><span class="etq interp">Interpretación</span>La conversación no es solo «sí o no». Casi todo gira alrededor de tres cosas: el fin del soporte, la seguridad y si el computador aguanta los requisitos.</p>
+</section>
+
+<div class="panel" id="resultados">
+  <h2>¿Qué dicen los comentarios?</h2>
+  <p class="base">Base: 249 comentarios analizados</p>
+  <div class="fila"><span class="nom">No vale la pena / me quedo en Windows 10</span><span class="num">116<small>47%</small></span><div class="pista"><span style="width:100%;background:var(--naranja)"></span></div></div>
+  <div class="fila"><span class="nom">Sí vale la pena / Windows 11 funciona bien</span><span class="num">44<small>18%</small></span><div class="pista"><span style="width:37.9%;background:var(--cyan)"></span></div></div>
+  <div class="fila"><span class="nom">Otros comentarios (réplicas, humor, dudas)</span><span class="num">36<small>14%</small></span><div class="pista"><span style="width:31%;background:var(--oro)"></span></div></div>
+  <div class="fila"><span class="nom">Depende del equipo y del uso</span><span class="num">32<small>13%</small></span><div class="pista"><span style="width:27.6%;background:var(--azul)"></span></div></div>
+  <div class="fila"><span class="nom">Prefieren Linux o sistemas más antiguos</span><span class="num">21<small>8%</small></span><div class="pista"><span style="width:18.1%;background:#c04bff"></span></div></div>
+  <p class="base" style="margin:6px 0 0;color:var(--gris);font-weight:400">Cada comentario se asignó a una sola categoría. La longitud de cada barra es proporcional a su cantidad.</p>
+</div>
+
+<figure>
+  <img src="infografia-win11.jpg" alt="Infografía: ¿Vale la pena pasar a Windows 11? Resumen de 249 comentarios analizados." onerror="this.closest('figure').classList.add('sin-imagen')">
+  <figcaption>Resumen en imagen. Puedes compartirla.</figcaption>
+</figure>
+
+<section>
+  <h2>Lo que sí sabemos: el soporte de Windows 10</h2>
+  <p><span class="etq hecho">Hecho verificado</span>Según Microsoft, Windows 10 llegó al final de su soporte el 14 de octubre de 2025. Desde esa fecha ya no ofrece ayuda técnica, nuevas funciones ni actualizaciones de seguridad gratuitas.</p>
+  <p><span class="etq hecho">Hecho verificado</span>Microsoft aclara que los computadores con Windows 10 siguen funcionando. Pero, sin actualizaciones de seguridad, quedan más expuestos a riesgos y virus.</p>
+  <p><span class="etq hecho">Hecho verificado</span>Existe un programa de pago o con condiciones, llamado «Actualizaciones de seguridad extendidas» (ESU), para equipos con Windows 10 versión 22H2. Hoy la página de Microsoft indica que cubre hasta el 12 de octubre de 2027. Textos anteriores hablaban de octubre de 2026, así que conviene revisar la fecha vigente y las condiciones en su sitio oficial.</p>
+  <p><span class="etq opinion">Opinión de usuarios</span>Algunos comentarios mencionan versiones especiales de Windows 10 (llamadas «LTSC») con soporte más largo. No lo verificamos aquí, así que lo dejamos como lo que dicen esas personas.</p>
+  <p class="nota" style="border:0;padding:0;margin:0 0 10px">Fuentes: Microsoft, «Windows 10 support has ended on October 14, 2025» (support.microsoft.com) y «Windows 10 Consumer Extended Security Updates» (microsoft.com/windows/extended-security-updates). Consultadas en noviembre de 2026.</p>
+</section>
+
+<section>
+  <h2>Lo que dicen unos y otros</h2>
+  <p><span class="etq opinion">Opinión de usuarios</span>Estas frases son percepciones personales de quienes comentaron, sin nombres. No las presentamos como hechos.</p>
+  <div class="lados">
+    <article class="lado no">
+      <h3>«No vale la pena»</h3>
+      <div class="cnt">116 de 249 comentarios analizados (47%)</div>
+      <blockquote><p>«Si funciona no se toca»</p></blockquote>
+      <blockquote><p>«Windows 11 es lo mismo que Windows 10, solo que le pusieron color blanco y le metieron más animaciones»</p></blockquote>
+      <blockquote><p>«Una PC es una herramienta, así que no gracias»</p></blockquote>
+      <blockquote><p>«Windows 11 es un animal comiendo RAM»</p></blockquote>
+      <p style="font-size:16px;color:var(--gris)">Sus razones más repetidas: el computador ya funciona bien, Windows 11 les parece más pesado y no ven mejoras que justifiquen el cambio.</p>
+    </article>
+    <article class="lado si">
+      <h3>«Sí vale la pena»</h3>
+      <div class="cnt">44 de 249 comentarios analizados (18%)</div>
+      <blockquote><p>«Cuando actualicé al 11 la misma computadora andaba mucho más rápida»</p></blockquote>
+      <blockquote><p>«Yo uso Windows 11 y no tengo ningún problema»</p></blockquote>
+      <blockquote><p>«Por la seguridad y compatibilidad sí»</p></blockquote>
+      <blockquote><p>«Windows 10 ya no tiene soporte»</p></blockquote>
+      <p style="font-size:16px;color:var(--gris)">Sus razones más repetidas: la seguridad, el fin del soporte y, en algunos casos, mejor rendimiento y compatibilidad con programas nuevos.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>Los que dicen «depende»</h2>
+  <p>El 13% de los comentarios (32) no responde sí ni no. Dice que todo depende del computador y de para qué se usa.</p>
+  <div class="lado otros" style="border-color:var(--oro)">
+    <blockquote><p>«Si tienes suficiente potencia en el equipo, vale la pena»</p></blockquote>
+    <blockquote><p>«Si el pc es limitado en recursos es mejor quedarse con el Windows anterior»</p></blockquote>
+  </div>
+  <p style="margin-top:14px"><span class="etq interp">Interpretación</span>Para este grupo, la edad y la potencia del equipo pesan más que la versión de Windows.</p>
+</section>
+
+<section>
+  <h2>Otras salidas: Linux y sistemas antiguos</h2>
+  <p>El 8% de los comentarios (21) propone otro camino: cambiar a Linux o seguir con versiones más viejas como Windows 7 o XP. Algunos lo dicen en serio y otros con humor.</p>
+  <div class="lado otros" style="border-color:var(--oro)">
+    <blockquote><p>«Mejor instalar Linux»</p></blockquote>
+    <blockquote><p>«Yo con XP 2026»</p></blockquote>
+  </div>
+</section>
+
+<section>
+  <h2>Temas que generan debate</h2>
+  <ul class="temas">
+    <li><strong>Soporte y seguridad</strong><span>Unos dicen que seguir sin actualizaciones es un riesgo. Otros dicen que nunca tuvieron problemas.</span></li>
+    <li><strong>Rendimiento y requisitos</strong><span>Algunos ven Windows 11 más lento o exigente. Otros dicen que les funciona mejor.</span></li>
+    <li><strong>Linux y alternativas</strong><span>Algunos proponen salir de Windows. Otros cuentan que a su empresa no le funcionó.</span></li>
+    <li><strong>Sistemas antiguos (7, XP)</strong><span>Quienes siguen con versiones viejas lo hacen porque «les funcionan».</span></li>
+    <li><strong>IA y privacidad</strong><span>Varios comentarios critican las funciones de IA y la recolección de datos. Es una percepción de los usuarios; aquí no la verificamos.</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Una observación sobre cómo comentan</h2>
+  <p><span class="etq hecho">Dato de la muestra</span>Al revisar los comentarios, vimos una diferencia de estilo. De los 116 comentarios del «No», 24 (21%) tienen tres palabras o menos, por ejemplo «No», «No, no y no» o «Nah». Entre los 44 del «Sí», ninguno es así de corto. El «No» típico tiene 11 palabras y el «Sí» típico, 18.</p>
+  <p><span class="etq interp">Interpretación</span>Esto no quiere decir que el «No» tenga menos razones. Una respuesta corta es natural cuando la opinión es simple: «yo sigo como estoy». Pero sí muestra que quienes defienden el cambio suelen explicar por qué, mientras que muchos de los que lo rechazan solo responden.</p>
+</section>
+
+<div class="panel">
+  <h2>Conclusión</h2>
+  <p>Casi la mitad de los comentarios analizados (47%) dice que no vale la pena actualizar y prefiere seguir con Windows 10. El 18% defiende Windows 11 y el 13% dice que depende del equipo. La conversación gira en torno al fin del soporte, la seguridad y los requisitos de hardware.</p>
+  <p><span class="etq interp">Lo que nos deja</span>Muchos prefieren no cambiar si su PC ya funciona bien. Quienes defienden Windows 11 hablan de seguridad y mejor rendimiento. El hardware y el soporte dividen la conversación.</p>
+  <p style="margin:0"><span class="etq hecho">Para tener en cuenta</span>Windows 10 ya no recibe actualizaciones de seguridad gratuitas. Antes de decidir, revisa si tu computador es compatible con Windows 11 y consulta las opciones en el sitio oficial de Microsoft.</p>
+</div>
+
+<div class="cierre"><p>¿Tú qué opinas?<br>Comenta y participa.</p></div>
+
+<p class="nota"><strong>Cómo leer estos datos.</strong> Los porcentajes son sobre los 249 comentarios analizados de una sola publicación de Facebook (206 autores distintos, sin comentarios duplicados). No es una encuesta representativa ni muestra lo que piensan todos los usuarios de Windows. Cada comentario se clasificó en una categoría principal, y esa clasificación es una interpretación. Las citas son fragmentos breves de comentarios públicos, sin nombres. Windows y Microsoft son marcas de sus dueños; esta página no está afiliada a Microsoft.</p>
+
+</main>
+<footer><p class="nota" style="border:0;text-align:center">© Encuestas de hoy para el futuro</p></footer>
+</body>
+</html>
